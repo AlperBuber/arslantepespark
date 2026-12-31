@@ -10,6 +10,7 @@ import ahmetYasagan from "@/assets/mentors/ahmet-yasagan.jpg";
 import alperOnar from "@/assets/mentors/alper-onar.jpg";
 import aytulErcil from "@/assets/mentors/aytul-ercil.jpg";
 import barisKarakullukcu from "@/assets/mentors/baris-karakullukcu.png";
+import cagatayKaanKaratas from "@/assets/mentors/cagatay-kaan-karatas.jpg";
 import emreGuzer from "@/assets/mentors/emre-guzer.jpg";
 import enginSatana from "@/assets/mentors/engin-satana.jpg";
 import erdemMumtazHacipasaoglu from "@/assets/mentors/erdem-mumtaz-hacipasaoglu.jpg";
@@ -21,22 +22,27 @@ import gonulKamali from "@/assets/mentors/gonul-kamali.jpg";
 import gulsahCakir from "@/assets/mentors/gulsah-cakir.jpg";
 import hacerIlhan from "@/assets/mentors/hacer-ilhan.jpg";
 import hakanErkus from "@/assets/mentors/hakan-erkus.jpg";
+import halilAgah from "@/assets/mentors/halil-agah.jpg";
 import hasanYilmaz from "@/assets/mentors/hasan-yilmaz.jpg";
 import hurcanCoskun from "@/assets/mentors/hurcan-coskun.jpg";
+import ibrahimElbasi from "@/assets/mentors/ibrahim-elbasi.jpg";
 import ibrahimGezer from "@/assets/mentors/ibrahim-gezer.jpg";
 import inalcanGulec from "@/assets/mentors/inalcan-gulec.jpg";
 import ismailHaznedar from "@/assets/mentors/ismail-haznedar.png";
+import kadirCanKirkoyun from "@/assets/mentors/kadir-can-kirkoyun.jpg";
 import kubraAslanYilmaz from "@/assets/mentors/kubra-aslan-yilmaz.jpg";
 import mehmetOlmez from "@/assets/mentors/mehmet-olmez.jpg";
 import merveSusutKurc from "@/assets/mentors/merve-susut-kurc.png";
 import mineDedekoca from "@/assets/mentors/mine-dedekoca.jpg";
 import mustafaAtes from "@/assets/mentors/mustafa-ates.jpg";
 import mustafaTecdelioglu from "@/assets/mentors/mustafa-tecdelioglu.jpg";
+import nehirKalaycioglu from "@/assets/mentors/nehir-kalaycioglu.jpg";
 import nevraDuyguDuru from "@/assets/mentors/nevra-duygu-duru.jpg";
 import osmanYagiz from "@/assets/mentors/osman-yagiz.jpg";
 import omerHantal from "@/assets/mentors/omer-hantal.jpg";
 import ozcanCavus from "@/assets/mentors/ozcan-cavus.jpg";
 import ozgeOzturk from "@/assets/mentors/ozge-ozturk.jpg";
+import ozgurBercin from "@/assets/mentors/ozgur-bercin.jpg";
 import perihanCelik from "@/assets/mentors/perihan-celik.jpg";
 import sadikKoseoglu from "@/assets/mentors/sadik-koseoglu.jpg";
 import selimAgca from "@/assets/mentors/selim-agca.jpg";
@@ -45,6 +51,7 @@ import selmaBahcivanoglu from "@/assets/mentors/selma-bahcivanoglu.jpg";
 import serhatSener from "@/assets/mentors/serhat-sener.jpg";
 import sibelSoyakEsder from "@/assets/mentors/sibel-soyak-esder.png";
 import tanselKaya from "@/assets/mentors/tansel-kaya.png";
+import tarikSonmez from "@/assets/mentors/tarik-sonmez.jpg";
 import timurSirt from "@/assets/mentors/timur-sirt.jpg";
 import tolgaBildirici from "@/assets/mentors/tolga-bildirici.jpg";
 import tuncBerkman from "@/assets/mentors/tunc-berkman.jpg";
@@ -94,6 +101,12 @@ const mentors: Mentor[] = [
     role: "Yapay Zeka ve Teknoloji Derneği Yönetim Kurulu Başkanı ve AIONIRE Kurucusu",
     linkedin: "https://www.linkedin.com/in/baris-karakullukcu/",
     photo: barisKarakullukcu,
+  },
+  {
+    name: "Çağatay Kaan Karataş",
+    role: "Tingz, Kurucu Ortak",
+    linkedin: "https://www.linkedin.com/in/cagataykaankaratas/",
+    photo: cagatayKaanKaratas,
   },
   {
     name: "Emre Güzer",
@@ -154,6 +167,12 @@ const mentors: Mentor[] = [
     photo: hakanErkus,
   },
   {
+    name: "Halil Agah",
+    role: "Türk Müşavir Mühendisler ve Mimarlar Birliği, Genel Sekreter",
+    linkedin: "https://www.linkedin.com/in/halil-agah-21ba30b/",
+    photo: halilAgah,
+  },
+  {
     name: "Doç. Dr. Hasan Yılmaz",
     role: "Malatya Teknokent Genel Müdürü",
     linkedin: "https://www.linkedin.com/in/hasan-y%C4%B1lmaz-7a3b57210/",
@@ -171,6 +190,12 @@ const mentors: Mentor[] = [
     photo: ibrahimGezer,
   },
   {
+    name: "Dr. İbrahim H. Elbaşı",
+    role: "H2O Yatırım, Genel Ortak",
+    linkedin: "https://www.linkedin.com/in/ibrahimelbasi/",
+    photo: ibrahimElbasi,
+  },
+  {
     name: "İnalcan Güleç",
     role: "Eksim Ventures, Kıdemli Girişim Sermayesi Yatırımcısı",
     linkedin: "https://www.linkedin.com/in/inalcangulec/",
@@ -181,6 +206,12 @@ const mentors: Mentor[] = [
     role: "Stratejik İşler - Stratejist & Yönetim Danışmanı (CMC)",
     linkedin: "https://www.linkedin.com/in/ihaznedar/",
     photo: ismailHaznedar,
+  },
+  {
+    name: "Kadir Can Kırkoyun",
+    role: "Üretken Akademi, Kurucu Ortak ve Genel Müdür",
+    linkedin: "https://www.linkedin.com/in/kadircankirkoyun/",
+    photo: kadirCanKirkoyun,
   },
   {
     name: "Dr. Kübra Aslan Yılmaz",
@@ -223,6 +254,12 @@ const mentors: Mentor[] = [
     photo: mustafaTecdelioglu,
   },
   {
+    name: "Nehir Kalaycıoğlu",
+    role: "Girişimci ve Üst Düzey Yönetici",
+    linkedin: "https://www.linkedin.com/in/nehirkalaycioglu/",
+    photo: nehirKalaycioglu,
+  },
+  {
     name: "Nevra Duygu Duru",
     role: "B-Connector, Arslantepe Spark Program Direktörü",
     linkedin: "https://www.linkedin.com/in/nevraduyguduru/",
@@ -251,6 +288,12 @@ const mentors: Mentor[] = [
     role: "İnönü Üniversitesi Teknoloji Transfer Ofisi, Türk Patent ve Marka Kurumu Sınai Mülkiyet Danışmanı",
     linkedin: "https://www.linkedin.com/in/dr-%C3%B6zge-%C3%B6zt%C3%BCrk-25b838111/",
     photo: ozgeOzturk,
+  },
+  {
+    name: "Özgür Berçin",
+    role: "Kolay Gelsin, Strateji ve Büyüme Direktörü",
+    linkedin: "https://www.linkedin.com/in/ozgurbercin/",
+    photo: ozgurBercin,
   },
   {
     name: "Perihan Çelik",
@@ -299,6 +342,12 @@ const mentors: Mentor[] = [
     role: "The Mindstone Blockchain Labs, Genel Müdür",
     linkedin: "https://www.linkedin.com/in/tanselkaya/",
     photo: tanselKaya,
+  },
+  {
+    name: "Tarık Sönmez",
+    role: "Proword, Educall & Edubook, Kurucu",
+    linkedin: "https://www.linkedin.com/in/tarik-sonmez/",
+    photo: tarikSonmez,
   },
   {
     name: "Timur Sırt",
